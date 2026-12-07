@@ -30,3 +30,9 @@ I’m a software engineer focused on Python backend services, data integration, 
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-9A4600?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![CatBoost](https://img.shields.io/badge/CatBoost-F7D448?style=for-the-badge&logoColor=black)
+
+
+## Certifications
+
+[![Microsoft Certified: Azure AI Fundamentals (AI-901)](https://img.shields.io/badge/Azure%20AI%20Fundamentals-AI--901-0062AD?style=for-the-badge)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
+[![Microsoft Certified: Azure Fundamentals (AZ-900)](https://img.shields.io/badge/Azure%20Fundamentals-AZ--900-0062AD?style=for-the-badge)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
