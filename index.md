@@ -11,24 +11,30 @@ I'm a software engineer focused on Python backend services, data integration, an
 
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-3B4252?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![PostgreSQL with psycopg2](https://img.shields.io/badge/PostgreSQL-psycopg2-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Cloud & Backend
+### Backend & Cloud
 
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0062AD?style=for-the-badge)
+![Azure Functions](https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-3B4252?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-B33A22?style=for-the-badge&logo=git&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865?style=for-the-badge)
+![Azure Storage](https://img.shields.io/badge/Azure%20Storage-0062AD?style=for-the-badge)
 
 ### Data & Analytics
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-
-### Applied Machine Learning
-
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-9A4600?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-F7D448?style=for-the-badge&logoColor=black)
+![CatBoost](https://img.shields.io/badge/CatBoost-F7D448?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-5B3E91?style=for-the-badge)
 
+### Tools
+
+![Git](https://img.shields.io/badge/Git-B33A22?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-C84D1F?style=for-the-badge&logo=postman&logoColor=white)
 
 ## Certifications
 
