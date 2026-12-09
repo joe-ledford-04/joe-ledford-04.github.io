@@ -29,7 +29,7 @@ I'm a software engineer focused on Python backend services, data integration, an
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-9A4600?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![CatBoost](https://img.shields.io/badge/CatBoost-F7D448?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-5B3E91?style=for-the-badge)
+[![NLTK](https://img.shields.io/badge/NLTK-5B3E91?style=for-the-badge)](https://www.nltk.org/)
 
 ### Tools
 
