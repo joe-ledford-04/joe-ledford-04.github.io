@@ -3,7 +3,7 @@ layout: single
 title: "About Me"
 author_profile: true
 ---
-I’m a software engineer focused on Python backend services, data integration, and batch pipelines. At Tata Consultancy Services, I build APIs and data workflows for automotive engineering. My featured Databricks project shows how I used PySpark and Delta Lake to turn raw mobility data into validated tables for an operations dashboard.
+I'm a software engineer focused on Python backend services, data integration, and applied machine learning. At Tata Consultancy Services, I build REST APIs and data workflows on Azure for an enterprise automotive engineering platform, from PostgreSQL and Microsoft Fabric data retrieval to cloud storage and deployed Azure Functions. Before that, I built the preprocessing pipeline for a five-person home price prediction team at IDX Exchange, and I've done independent work in time-series forecasting and NLP. I'm based in New Jersey and actively seeking software engineering roles on the West Coast.
 
 ## Technical Skills
 
