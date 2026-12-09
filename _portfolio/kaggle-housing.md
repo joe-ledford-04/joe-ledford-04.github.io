@@ -1,6 +1,6 @@
 ---
 title: "Kaggle Housing Price Competition"
-order: 5
+order: 4
 excerpt: "Machine learning model predicting housing prices. Top 10% finish with RMSE of 0.12106."
 image: /assets/images/kaggleVisualization.png
 ---
