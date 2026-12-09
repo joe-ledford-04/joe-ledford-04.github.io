@@ -7,13 +7,6 @@ I'm a software engineer focused on Python backend services, data integration, an
 
 ## Technical Skills
 
-### Data Engineering & Lakehouse
-
-![Databricks](https://img.shields.io/badge/Databricks-B92718?style=for-the-badge&logo=databricks&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-A34013?style=for-the-badge&logo=apachespark&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/%CE%94%20Delta%20Lake-006B77?style=for-the-badge)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
 ### Languages & Databases
 
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)
@@ -25,6 +18,11 @@ I'm a software engineer focused on Python backend services, data integration, an
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0062AD?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-007B70?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-B33A22?style=for-the-badge&logo=git&logoColor=white)
+
+### Data & Analytics
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
 
 ### Applied Machine Learning
 
