@@ -1,6 +1,6 @@
 ---
 title: "Cherry Blossom Prediction 2026"
-order: 1
+order: 3
 excerpt: "Forecasting peak bloom dates using chill accumulation and growing degree days for GMU/WSA's Cherry Blossom Competition."
 ---
 ## Overview
